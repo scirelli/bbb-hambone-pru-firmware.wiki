@@ -6,7 +6,7 @@ Located at `/var/lib/cloud9/common/Makefile`. This is what should be used to com
 ## Configuring PRU Pins
 
 ### Output
-See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#details_configure_servos)
+See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#details_configure_servos)  
 It seems that among the beagle boards, Blue has the common pins, which are already configured. There is an additional set of pins to configure for Black
 ```
 pins="P8_27 P8_28 P8_29 P8_30 P8_39 P8_40 P8_41 P8_42"
@@ -18,7 +18,7 @@ done
 ```
 
 ### Input
-See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#details_configure_encoders)
+See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#details_configure_encoders)  
 Similar to setting up outputs. Blue is already setup Black needs a couple setup.
 ```
 pins="P8_16 P8_15"
@@ -30,13 +30,20 @@ do
 done
 ```
 
+
+
 ## Debugging
+See [Cookbook](https://beagleboard.org/static/prucookbook/#debug_prudebug)  
+Simple [PRU debugger](https://github.com/RRvW/prudebug-rl)  
+Simple [PRU debugger](https://github.com/MarkAYoder/BeagleBoard-exercises/tree/master/pru/prudebug) that has byte addressing  
 Check error messages using
 ```
 dmesg -Hw
 ```
-`-H` human readable dates. 
+`-H` human readable dates.  
 `w` watch/wait for more messages.
+
+
 
 ## Glossary
 * Quadrature Encoder interface (eQEP)
