@@ -48,3 +48,4 @@ Printing text over UART see [PRU Cookbook](https://beagleboard.org/static/prucoo
 
 ## Glossary
 * Quadrature Encoder interface (eQEP)
+* __R30 and __R31: Are PRU output (__R30) and input (__R31) registers. 
