@@ -43,7 +43,8 @@ dmesg -Hw
 `-H` human readable dates.  
 `w` watch/wait for more messages.
 
-
+### UART
+Printing text over UART see [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_uart)
 
 ## Glossary
 * Quadrature Encoder interface (eQEP)
