@@ -33,6 +33,39 @@ done
 ```
 
 
+## Reading/Writing GPIO Pins
+You use `__R30` (output) and `__R31` (input) to r/w the GPIO pins. Using `__R30` and `__R31` provides the fastest access but to a small subset of all the pins.<br/>
+```
+...
+     uint32_t gpio = P9_31;	// Select which pin to toggle.;
+
+	/* Clear SYSCFG[STANDBY_INIT] to enable OCP master port */
+	CT_CFG.SYSCFG_bit.STANDBY_INIT = 0;
+
+	while(1) {
+		__R30 |= gpio;		// Set the GPIO pin to 1
+		__delay_cycles(100000000);
+		__R30 &= ~gpio;		// Clear the GPIO pin
+		__delay_cycles(100000000);
+	}
+...
+```
+[source](https://github.com/MarkAYoder/PRUCookbook/blob/master/docs/05blocks/code/pwm1.pru0.c)
+<br/>
+You can access all the pins using OCP. See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_accessing_gpio)
+```
+...
+    uint32_t *gpio0 = (uint32_t *)GPIO0;
+
+    while(1) {
+        gpio0[GPIO_SETDATAOUT] = P9_11;
+        __delay_cycles(100000000);
+        gpio0[GPIO_CLEARDATAOUT] = P9_11;
+        __delay_cycles(100000000);
+    }
+...
+```
+[source](https://github.com/MarkAYoder/PRUCookbook/blob/master/docs/06io/code/gpio.pru0.c)
 
 ## Debugging
 See [Cookbook](https://beagleboard.org/static/prucookbook/#debug_prudebug)  
