@@ -1,4 +1,6 @@
 # Notes
+
+
 ## The BBB Standard Makefile
 Located at `/var/lib/cloud9/common/Makefile`. This is what should be used to compile PRU code. [RPU Cookbook](https://beagleboard.org/static/prucookbook/#details_makefile)
 
@@ -46,6 +48,12 @@ dmesg -Hw
 ### UART
 Printing text over UART see [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_uart)
 
+
+## PRU Shared Memory with ARM processor
+See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_pwm_frequency)
+
+
 ## Glossary
-* Quadrature Encoder interface (eQEP)
-* __R30 and __R31: Are PRU output (__R30) and input (__R31) registers. 
+* eQEP: Quadrature Encoder interface.
+* __R30 and __R31: Are PRU output (__R30) and input (__R31) registers.
+* OCP: One chip peripheral.
