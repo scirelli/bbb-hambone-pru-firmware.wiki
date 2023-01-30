@@ -96,3 +96,6 @@ See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_
 ## References
 * [Foundational Components PRU-ICSS_PRU_ICSSG](https://software-dl.ti.com/processor-sdk-linux/esd/docs/latest/linux/Foundational_Components_PRU-ICSS_PRU_ICSSG.html)
 * [PRU Source](https://git.ti.com/cgit/pru-software-support-package/pru-software-support-package/tree/include?id=aa9606013059eb8728bcc1165c5032f0589469e0)
+* [setcap](https://gist.github.com/donaldh/8ef47058c0d5a68be413) cap_sys_rawio
+* [Python DevMem](https://github.com/kylemanna/pydevmem)
+* [PRU Send Msg Example](https://forum.beagleboard.org/t/pru-rpmsg-send-triggers-interrupt/31051/3)
