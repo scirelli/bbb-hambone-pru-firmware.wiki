@@ -91,3 +91,8 @@ See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_
 * **__R30 and __R31**: Are PRU output (__R30) and input (__R31) registers.
 * **OCP**: One chip peripheral.
 * **pru_rproc**: PRU Subsystem Remote Processor.
+
+
+## References
+* [Foundational Components PRU-ICSS_PRU_ICSSG](https://software-dl.ti.com/processor-sdk-linux/esd/docs/latest/linux/Foundational_Components_PRU-ICSS_PRU_ICSSG.html)
+* [PRU Source](https://git.ti.com/cgit/pru-software-support-package/pru-software-support-package/tree/include?id=aa9606013059eb8728bcc1165c5032f0589469e0)
