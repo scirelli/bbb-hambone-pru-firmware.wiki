@@ -130,6 +130,14 @@ See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_
   ```
   **dst**: the destination address where the message will be sent. Until I find the docs on this there's a magic address `1024` where channel addressing starts? The first channel address is `1024`, the second is `1025`? This is what testing indecates.
 
+```
+/* Used to distinguish between bound and connected socket channels in the
+ * radix tree index space.
+ * Must match value as in drivers/rpmsg/virtio_rpmsg_bus.c:
+ */
+#define RPMSG_RESERVED_ADDRESSES     (1024)
+```
+https://git.ti.com/cgit/rpmsg/rpmsg/tree/net/rpmsg/rpmsg_proto.c?id=ace6f9cfeea0ac958b6b0a53059fd0a72635e695
 
 
 ## Glossary
