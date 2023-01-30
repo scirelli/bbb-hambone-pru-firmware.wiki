@@ -128,7 +128,7 @@ int16_t pru_rpmsg_send(
     uint16_t			len
 );
 ```
-*dst*: the destination address where the message will be sent. Until I find the docs on this there's a magic address `1024` where channel addressing starts? The first channel address is `1024`, the second is `1025`? This is what testing indecates.
+**dst**: the destination address where the message will be sent. Until I find the docs on this there's a magic address `1024` where channel addressing starts? The first channel address is `1024`, the second is `1025`? This is what testing indecates.
 
 
 
