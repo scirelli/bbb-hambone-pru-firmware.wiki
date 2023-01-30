@@ -89,46 +89,46 @@ See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_
 
 ## RPMSG
 * [pru_rpmsg_send](https://git.ti.com/cgit/pru-software-support-package/pru-software-support-package/tree/include/pru_rpmsg.h?h=master)
-```
-/**
-* Summary	:	pru_rpmsg_send sends a message to the ARM host using the
-*			virtqueues in the pru_rpmsg_transport structure. The
-*			source and destination address of the message are passed
-*			in as parameters to the function. The data to be sent and
-*			its length are passed in the data and len parameters.
-*
-* Parameters	:	transport: a pointer to the transport layer from which the
-*				   message should be sent
-*			src: the source address where this message will originate
-*			dst: the destination address where the message will be sent
-*			data: a pointer to a local data buffer containing the
-*			      message payload
-*			len: the length of the message payload
-*
-* Description	:	pru_rpmsg_send sends a message to the src parameter and
-*			from the dst parameter. The transport structure defines the
-*			underlying transport mechanism that will be used. The
-*			data parameter is a pointer to a local buffer that should
-*			be sent to the destination address and the len parameter is
-*			the length of that buffer.
-*
-* Return Value	:	Returns PRU_RPMSG_NO_BUF_AVAILABLE if there is currently no
-*			buffer available for send. Returns PRU_RPMSG_BUF_TOO_SMALL
-*			if the buffer from the vring is too small to hold the
-*			message payload being sent. Returns PRU_RPMSG_INVALID_HEAD
-*			if the head index returned for the send buffer is invalid.
-*			Returns PRU_RPMSG_SUCCESS if the message is successfully
-*			sent.
-*/
-int16_t pru_rpmsg_send(
-    struct pru_rpmsg_transport	*transport,
-    uint32_t			src,
-    uint32_t			dst,
-    void			*data,
-    uint16_t			len
-);
-```
-**dst**: the destination address where the message will be sent. Until I find the docs on this there's a magic address `1024` where channel addressing starts? The first channel address is `1024`, the second is `1025`? This is what testing indecates.
+  ```
+  /**
+  * Summary	:	pru_rpmsg_send sends a message to the ARM host using the 
+  *			virtqueues in the pru_rpmsg_transport structure. The
+  *			source and destination address of the message are passed
+  *			in as parameters to the function. The data to be sent and
+  *			its length are passed in the data and len parameters.
+  *
+  * Parameters	:	transport: a pointer to the transport layer from which the
+  *				   message should be sent
+  *			src: the source address where this message will originate
+  *			dst: the destination address where the message will be sent
+  *			data: a pointer to a local data buffer containing the
+  *			      message payload
+  *			len: the length of the message payload
+  *
+  * Description	:	pru_rpmsg_send sends a message to the src parameter and
+  *			from the dst parameter. The transport structure defines the
+  *			underlying transport mechanism that will be used. The
+  *			data parameter is a pointer to a local buffer that should
+  *			be sent to the destination address and the len parameter is
+  *			the length of that buffer.
+  *
+  * Return Value	:	Returns PRU_RPMSG_NO_BUF_AVAILABLE if there is currently no
+  *			buffer available for send. Returns PRU_RPMSG_BUF_TOO_SMALL
+  *			if the buffer from the vring is too small to hold the
+  *			message payload being sent. Returns PRU_RPMSG_INVALID_HEAD
+  *			if the head index returned for the send buffer is invalid.
+  *			Returns PRU_RPMSG_SUCCESS if the message is successfully
+  *			sent.
+  */
+  int16_t pru_rpmsg_send(
+      struct pru_rpmsg_transport	*transport,
+      uint32_t			src,
+      uint32_t			dst,
+      void			*data,
+      uint16_t			len
+  );
+  ```
+  **dst**: the destination address where the message will be sent. Until I find the docs on this there's a magic address `1024` where channel addressing starts? The first channel address is `1024`, the second is `1025`? This is what testing indecates.
 
 
 
