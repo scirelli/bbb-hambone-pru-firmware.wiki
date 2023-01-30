@@ -90,3 +90,4 @@ See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_
 * **eQEP**: Quadrature Encoder interface.
 * **__R30 and __R31**: Are PRU output (__R30) and input (__R31) registers.
 * **OCP**: One chip peripheral.
+* **pru_rproc**: PRU Subsystem Remote Processor.
