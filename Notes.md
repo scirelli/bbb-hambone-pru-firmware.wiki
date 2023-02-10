@@ -139,6 +139,21 @@ See [PRU Cookbook](https://beagleboard.org/static/prucookbook/#_controlling_the_
 ```
 https://git.ti.com/cgit/rpmsg/rpmsg/tree/net/rpmsg/rpmsg_proto.c?id=ace6f9cfeea0ac958b6b0a53059fd0a72635e695
 
+## Pinmux
+```
+ Bit Number       8 7 6 5 4 3 2 1 0 
+                           c r s p m m m     m = 3 mode bits [0-7]     
+                                             p = 0 pullups/pulldowns enabled, 1 pullups/pulldowns disabled
+                                             s = 0 pulldown selected, 1 pullup selected     
+                                             r = 0 pin is output, 1 pin is input
+                                             c = 0 fast slew control, 1 = slow slew control
+```
+```
+cat /sys/kernel/debug/pinctrl/44e10800.pinmux-pinctrl-single/pins
+```
+```
+cat /sys/kernel/debug/pinctrl/44e10800.pinmux-pinctrl-single/pinmux-pins
+```
 
 ## Glossary
 * **eQEP**: Quadrature Encoder interface.
@@ -153,3 +168,4 @@ https://git.ti.com/cgit/rpmsg/rpmsg/tree/net/rpmsg/rpmsg_proto.c?id=ace6f9cfeea0
 * [setcap](https://gist.github.com/donaldh/8ef47058c0d5a68be413) cap_sys_rawio
 * [Python DevMem](https://github.com/kylemanna/pydevmem)
 * [PRU Send Msg Example](https://forum.beagleboard.org/t/pru-rpmsg-send-triggers-interrupt/31051/3)
+* [UsingDeviceTreesToConfigurePRUIOPins](https://ofitselfso.com/BeagleNotes/UsingDeviceTreesToConfigurePRUIOPins.php)
