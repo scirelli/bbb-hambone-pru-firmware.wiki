@@ -147,7 +147,7 @@ Outputs:
 ```
 pin 14 (44e10838) 00000027 pinctrl-single
 ```
-Format of bit flags (00000027):
+Format of bit flags (0x00000027):
 ```
  Bit Number       8 7 6 5 4 3 2 1 0 
                            c r s p m m m     m = 3 mode bits [0-7]     
